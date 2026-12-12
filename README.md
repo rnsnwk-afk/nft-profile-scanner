@@ -1,4 +1,16 @@
-# Telegram profile NFT scanner
+<div align="center">
+
+# NFT Profile Scanner
+
+**Сканер NFT-подарков в профилях Telegram**
+
+![Python](https://img.shields.io/badge/Python%203.11+-3776AB?logo=python&logoColor=white)
+![Telethon](https://img.shields.io/badge/Telethon-26A5E4?logo=telegram&logoColor=white)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+</div>
+
+## О проекте
 
 Скрипт работает без списка групп и username-кандидатов. Он получает типы подарков из Telegram, подбирает slug вида `Название-номер`, случайно проверяет номера через Telegram API и сохраняет только те collectible gifts, которые действительно закреплены в профиле. Найденные строки выводятся в консоль и добавляются в `found_nfts.csv`.
 
