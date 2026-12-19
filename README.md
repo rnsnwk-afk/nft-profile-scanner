@@ -1,22 +1,28 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 576px)" srcset="docs/readme/compact.svg">
+    <img src="docs/readme/cover.svg" width="100%" alt="NFT Profile Scanner — Подарки в профилях">
+  </picture>
+</p>
 
-# NFT Profile Scanner
+<p align="center">
+  <a href="#start"><img src="docs/readme/start-sky.svg" alt="Запуск" width="112"></a> &nbsp;
+  <a href="https://github.com/rnsnwk-afk/nft-profile-scanner/archive/refs/heads/main.zip"><img src="docs/readme/zip.svg" alt="Скачать ZIP" width="147"></a>
+</p>
 
-**Сканер NFT-подарков в профилях Telegram**
+<p align="center"><strong>Сканер NFT-подарков в профилях Telegram</strong></p>
 
-![Python](https://img.shields.io/badge/Python%203.11+-3776AB?logo=python&logoColor=white)
-![Telethon](https://img.shields.io/badge/Telethon-26A5E4?logo=telegram&logoColor=white)
-![License: MIT](https://img.shields.io/badge/license-MIT-green)
+<p align="center"><sub>Python · Telethon · <a href="LICENSE">MIT</a></sub></p>
 
-</div>
-
-## О проекте
+## <a><img src="docs/readme/scan.svg" width="35" alt="" align="absmiddle"></a>О проекте
 
 Скрипт работает без списка групп и username-кандидатов. Он получает типы подарков из Telegram, подбирает slug вида `Название-номер`, случайно проверяет номера через Telegram API и сохраняет только те collectible gifts, которые действительно закреплены в профиле. Найденные строки выводятся в консоль и добавляются в `found_nfts.csv`.
 
 Telegram считает slug отдельным идентификатором, поэтому формат `Название-номер` используется здесь как генератор кандидатов: скрипт проверяет slug через API и пропускает несуществующие ссылки. Каталог API включает доступные типы подарков и некоторые подарки, распроданные ранее; полного каталога всех когда-либо выпущенных коллекций Telegram не обещает. Поэтому старые коллекции без доступных подарков или перепродаж могут не попасть в автоматический список.
 
-## Запуск
+<a id="start"></a>
+
+## <a><img src="docs/readme/terminal.svg" width="35" alt="" align="absmiddle"></a>Запуск
 
 1. Получи `api_id` и `api_hash` на [my.telegram.org](https://my.telegram.org).
 2. Установи зависимость:
@@ -50,4 +56,8 @@ python profile_gifts.py --checks 0
 
 ---
 
-<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
+<p align="center">
+  <a href="https://t.me/cunemu"><img src="docs/readme/dm-sky.svg" alt="Написать в Telegram" width="222"></a>
+</p>
+
+[Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
